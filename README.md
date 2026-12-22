@@ -20,7 +20,6 @@ Native garage customization and independent stance tuning for **Vodka** and **La
 - 17 independent stance categories with 449 presets: camber, wheel spacing, rim offset, wheel width, rim diameter, and lift/lowering, including front/rear adjustments where supported.
 - Front, rear and whole-vehicle previews using the native garage cameras.
 - English names and descriptions for the new stance presets.
-- No continuous diagnostic logging.
 
 The preview includes experimental cross-shop upholstery material availability and free native stance completion. Camber and other adjustments have been verified in preview, but committing and saving all of them has not yet been confirmed. Compatibility filtering remains in place for model-specific parts.
 
