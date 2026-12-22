@@ -25,6 +25,10 @@ Native garage customization and independent stance tuning for **Vodka** and **La
 
 The preview includes experimental cross-shop upholstery material availability and free native stance completion. Camber and other adjustments have been verified in preview, but committing and saving all of them has not yet been confirmed. Compatibility filtering remains in place for model-specific parts.
 
+## Known issues
+
+See [Known issues](KNOWN-ISSUES.md) for reported limitations, experimental fixes and compatibility details.
+
 ## Compatibility
 
 | Environment | Status |
