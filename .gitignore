@@ -1,0 +1,18 @@
+# Local files only; never publish extracted/rebuilt resources or dependency binaries.
+/local-inputs/
+/build/
+/research/
+/sdk/
+/stance-label-mod-staging/data.rpf/
+/stance-camera-mod-staging/pack/
+__pycache__/
+*.pyc
+*.obj
+*.lib
+*.exp
+*.log
+*.asi
+*.rpf
+*.zscript
+*.zmt
+*.zldbmt

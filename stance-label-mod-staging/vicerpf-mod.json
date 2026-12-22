@@ -1,0 +1,11 @@
+{
+  "author": "gluizpessin",
+  "build": "1.0.2.1",
+  "description": "Native localized labels for 17 individual stance submenus and 449 adjustment presets.",
+  "files": [
+    "data.rpf/8410e9bb60b98d7e.rpf/5d9e90b6d1695111.zldbmt.json",
+    "data.rpf/8410e9bb60b98d7e.rpf/78e15e94a3da6455.zldbmt.json"
+  ],
+  "name": "Leonida Stancewerkz - Stance English Labels",
+  "version": "1.3"
+}

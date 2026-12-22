@@ -1,0 +1,10 @@
+{
+  "author": "gluizpessin",
+  "build": "1.0.2.1",
+  "description": "Native stance cameras and free single-preset stance completion via the original garage success handler.",
+  "files": [
+    "pack/story000/story000_script.rpf/6f50e302767e8a04.rpf/973ba46b8bfc304b.zscript"
+  ],
+  "name": "Leonida Stancewerkz - Stance Cameras",
+  "version": "1.1"
+}
