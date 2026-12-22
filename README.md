@@ -6,8 +6,10 @@ Native garage customization and independent stance tuning for **Vodka** and **La
 
 ## Download
 
-- [Download v0.1.0 Preview (.zip)](https://github.com/gluizpessin/Leonida-Stancewerkz/raw/refs/heads/main/downloads/Leonida-Stancewerkz-v0.1.0-preview.zip) — compiled plugins
-- [Download resource preparation tools and source](https://github.com/gluizpessin/Leonida-Stancewerkz/archive/refs/heads/main.zip)
+[Official preview release](https://github.com/gluizpessin/Leonida-Stancewerkz/releases/tag/v0.1.0-preview)
+
+- [Download v0.1.0 Preview (.zip)](https://github.com/gluizpessin/Leonida-Stancewerkz/releases/download/v0.1.0-preview/Leonida-Stancewerkz-v0.1.0-preview.zip) — compiled plugins
+- [Download resource preparation tools and source](https://github.com/gluizpessin/Leonida-Stancewerkz/archive/refs/tags/v0.1.0-preview.zip)
 - [SHA-256 checksum](downloads/SHA256SUMS.txt)
 
 ## Benefits
@@ -57,17 +59,30 @@ Close the runtime, remove the ten ASI files provided in the ZIP, and uninstall t
 
 ## Dependencies
 
+### Runtime requirements
+
 | Dependency | Purpose |
 |---|---|
 | [Vodka](https://github.com/skuza-oss/vodka) or Larp | Runtime and mod environment |
-| [ViceHook](https://github.com/0x000NULL/vicehook/releases/latest) | Native plugin support |
-| [vicerpf](https://github.com/0x000NULL/vicerpf) | Local resource preparation |
-| [vicerpf-modloader](https://github.com/0x000NULL/vicerpf-modloader) | Loads prepared resource patches |
-| [AVUR](https://github.com/Picerus/all-vehicle-unlock-register) | Previously restricted vehicle registration and access |
-| [ExtendedShops](https://github.com/iMex6K/ExtendedShops) | Part of the tested customization stack |
-| Python 3 and PowerShell | Generate and install resource patches |
+| [ViceHook](https://github.com/0x000NULL/vicehook/releases/latest) | Required native plugin API |
+| [vicerpf-modloader](https://github.com/0x000NULL/vicerpf-modloader) | Required to load the generated stance resource patches |
 
-Menyoo is optional and was present in the development setup. It is not a required dependency of these plugins.
+### Installation tools
+
+| Dependency | Purpose |
+|---|---|
+| [vicerpf](https://github.com/0x000NULL/vicerpf) | Local resource preparation and installation |
+| Python 3 and PowerShell | Generate and install resource patches; not needed during play |
+
+### Feature-specific and compatibility dependencies
+
+| Dependency | Status |
+|---|---|
+| [AVUR](https://github.com/Picerus/all-vehicle-unlock-register) | Used for previously restricted vehicle registration and garage access; no direct plugin import |
+| [ExtendedShops](https://github.com/iMex6K/ExtendedShops) | Present in the tested stack; independent operation still needs validation |
+| Menyoo | Optional; not required by our plugins |
+
+The goal is to make the project self-contained apart from the runtime and native hook. Until isolated tests are complete, the tested configuration includes AVUR and ExtendedShops.
 
 ## Build from source
 
