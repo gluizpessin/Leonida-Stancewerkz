@@ -2,7 +2,7 @@
 
 Native garage customization and independent stance tuning for **Vodka** and **Larp**.
 
-> **Work in progress — v0.1.0 Preview.** Back up your saves and existing mods before installing. Stance preview and camera behavior have been tested in Vodka; applying every adjustment and persistence still require validation.
+> **Work in progress — v0.1.0 Preview.** Back up your saves and existing mods before installing. Confirmed working on **Vodka 0.9.1**. Stance preview and camera behavior have been tested in Vodka; applying every adjustment and persistence still require validation.
 
 ## Video Demonstration
 
@@ -37,7 +37,7 @@ See [Known issues](KNOWN-ISSUES.md) for reported limitations, experimental fixes
 
 | Environment | Status |
 |---|---|
-| Vodka | Tested on supported build 1.0.2.1 |
+| Vodka 0.9.1 | Confirmed working; tested on supported build 1.0.2.1 |
 | Larp | Targeted; not yet runtime-tested |
 | English menus | New labels included |
 | Other menu languages | Not yet supported |
