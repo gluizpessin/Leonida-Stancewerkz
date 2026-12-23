@@ -44,22 +44,59 @@ See [Known issues](KNOWN-ISSUES.md) for reported limitations, experimental fixes
 
 Other mods that replace the same garage script or localization tables may conflict. Do not install alongside older versions of these plugins or resource patches.
 
-## How to
+## Installation (beginner-friendly)
 
-1. Close your runtime and back up your saves and existing mods.
-2. Install the dependencies listed below.
-3. Extract the compiled plugins from the preview ZIP into your runtime's ASI plugin directory. On the tested Vodka setup, this is the plugins directory.
-4. Extract the source ZIP to a separate working directory.
-5. Open PowerShell in that directory. Generate the local resource patches first using:
+### 1. Download everything you need
+
+- [Stancewerkz preview ZIP (compiled plugins)](https://github.com/gluizpessin/Leonida-Stancewerkz/releases/download/v0.1.0-preview/Leonida-Stancewerkz-v0.1.0-preview.zip)
+- [Stancewerkz source ZIP (includes the resource installer)](https://github.com/gluizpessin/Leonida-Stancewerkz/archive/refs/tags/v0.1.0-preview.zip)
+- [ViceHook](https://github.com/0x000NULL/vicehook/releases/latest)
+- [vicerpf-modloader](https://github.com/0x000NULL/vicerpf-modloader)
+- [vicerpf](https://github.com/0x000NULL/vicerpf)
+- [Python 3](https://www.python.org/downloads/)
+
+You need a working Vodka installation (0.9.1 confirmed). Larp is targeted but not yet tested. Install the dependencies according to their own instructions. The tested setup also includes AVUR and ExtendedShops; see Dependencies below.
+
+### 2. Install the plugins
+
+1. Close Vodka and back up your saves and existing mods.
+2. Right-click the compiled plugins ZIP and select **Extract All**.
+3. Open your Vodka installation folder (the folder containing `vodka.exe`).
+4. Copy the ten extracted `.asi` files into its `plugins` folder. Do not copy the ZIP itself.
+
+### 3. Prepare the garage resources
+
+1. Extract the source ZIP into a separate folder.
+2. Open the extracted folder containing `Prepare-Resources.ps1`.
+3. Right-click an empty area in that folder and choose **Open in Terminal**. Use a PowerShell tab.
+4. Copy the command below. Replace the three example paths with the actual locations on your PC:
+
+   - `D:\Title`: your local game installation folder.
+   - `D:\Vodka\mods`: the mods folder inside your Vodka installation.
+   - `D:\Tools\vicerpf.exe`: the full path to the downloaded vicerpf executable.
+
+   Keep the quotation marks around each path.
 
    ```powershell
    .\Prepare-Resources.ps1 -GameDirectory "D:\Title" -ModsDirectory "D:\Vodka\mods" -ViceRpf "D:\Tools\vicerpf.exe" -Layer vodka -PrepareOnly
    ```
 
-6. If both resource checks pass, run the same command without `-PrepareOnly` to install the patches. For Larp, use `-Layer larp` and the corresponding mods directory.
-7. Launch your runtime, visit a garage and open **Wheels > Stance**.
+5. Press Enter and wait for both resource checks to pass. If either fails, stop and check the paths and dependencies.
+6. Run the same command again, this time without `-PrepareOnly`:
 
-The resource preparation tool generates patches from your own local installation. Original resources, extracted scripts and third-party binaries are not included.
+   ```powershell
+   .\Prepare-Resources.ps1 -GameDirectory "D:\Title" -ModsDirectory "D:\Vodka\mods" -ViceRpf "D:\Tools\vicerpf.exe" -Layer vodka
+   ```
+
+   Remember to use your actual paths again. This installs the generated resource patches. For Larp, use `-Layer larp` and its corresponding mods directory.
+
+The tool generates patches from your own local installation. Original resources, extracted scripts and third-party binaries are not included.
+
+### 4. Use the mod
+
+Launch Vodka, visit a garage with a compatible vehicle and select **Wheels > Stance**. No separate menu or hotkey is required.
+
+If the menu does not appear, check that the ASI files are in the plugins folder, the resource installation completed successfully and all required dependencies are installed. See [Known issues](KNOWN-ISSUES.md) before reporting a bug.
 
 ### Uninstall
 
