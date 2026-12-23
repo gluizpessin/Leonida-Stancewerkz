@@ -4,6 +4,10 @@ Native garage customization and independent stance tuning for **Vodka** and **La
 
 > **Work in progress — v0.1.0 Preview.** Back up your saves and existing mods before installing. Stance preview and camera behavior have been tested in Vodka; applying every adjustment and persistence still require validation.
 
+## Video Demonstration
+
+[![Watch the Leonida Stancewerkz video demonstration](https://img.youtube.com/vi/RRUDe2k5MWk/hqdefault.jpg)](https://youtu.be/RRUDe2k5MWk)
+
 ## Download
 
 [Official preview release](https://github.com/gluizpessin/Leonida-Stancewerkz/releases/tag/v0.1.0-preview)
